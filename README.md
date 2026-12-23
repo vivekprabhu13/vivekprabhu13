@@ -16,7 +16,7 @@ I explain complex systems to business and engineering teams, and I've trained co
 | [Trip Manager](https://github.com/vivekprabhu13/trip-manager-app) | Mobile-first itinerary app with nested plans and document links | Next.js, Firebase |
 | [Korean Learning Level 1](https://github.com/vivekprabhu13/korean-learning-level1) · [**Live**](https://learn-korean-level1.netlify.app/) | Revision app I built for my Korean batchmates: Hangul, 50 verbs, 32 grammar patterns, dialogues and quizzes with audio | React, Vite, Tailwind |
 
-Demo videos are linked in each README. Live deployments are paused to protect API quota.
+Demo videos and screenshots are linked in each README. Live deployments are paused to protect API quota.
 
 ## Currently
 - Enrolled in the Codebasics AI Engineering Bootcamp (RAG, LangGraph agents, evals, MCP), finishing Jan 2027
