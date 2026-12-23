@@ -7,6 +7,8 @@ I explain complex systems to business and engineering teams, and I've trained co
 ## Featured projects
 | Project | What it does | Stack |
 |---|---|---|
+| [CounselBot](https://github.com/vivekprabhu13/counselbot) | Role-aware legal RAG: hybrid search (dense + BM25) with reranking, SQL RAG, and matter-level "ethical walls" enforced server-side. Fictional dataset | Python, FastAPI, Qdrant, LangChain, Next.js |
+| [Voice Visit](https://github.com/vivekprabhu13/voice-visit) · [**Demo video**](https://drive.google.com/file/d/1UJaLKgj4MuIeYZ5ezBgdrGSFETfQ4s4a/view?usp=drive_link) | Voice-first visit logger for ASHA community health workers: speech-to-text, tool-calling agent, read-back confirmation, human approval for high-risk readings. Synthetic data | React, Express, Gemini, Firebase |
 | [Executive Briefing Generator + Evals](https://github.com/vivekprabhu13/exec-briefing-evals) | Claude API tool that turns technical updates into executive briefs, with an eval harness (checks plus LLM judge) comparing 3 prompts and 2 models | Python, Claude API |
 | [Electoral Intelligence](https://github.com/vivekprabhu13/electoral-intelligence-india) | Gemini assistant that answers Indian voter-registration and polling questions with an ECI-grounded persona | React, Vite, Gemini, Docker, Cloud Build |
 | [KrowdFlux](https://github.com/vivekprabhu13/krowdflux-crowd-management-app) | Stadium companion: ticket OCR into structured data plus a context-aware chat assistant | React, TypeScript, Gemini |
